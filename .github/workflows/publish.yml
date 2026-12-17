@@ -123,7 +123,7 @@ jobs:
 
       - name: Publish to npm
         if: steps.release-state.outputs.pending == '0' && steps.release-state.outputs.prerelease == 'false'
-        uses: changesets/action/publish@v2.1.2
+        uses: changesets/action/publish@v2.2.0
         with:
           script: pnpm exec changeset publish
           create-github-releases: true
