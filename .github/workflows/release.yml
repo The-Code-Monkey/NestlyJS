@@ -58,7 +58,7 @@ jobs:
       # is never granted to the job that can write pull requests.
       - name: Create or update the version pull request
         if: steps.changesets.outputs.pending != '0'
-        uses: changesets/action/version@v2.1.2
+        uses: changesets/action/version@v2.2.0
         with:
           script: pnpm exec changeset version
           commit-message: "chore: release packages"
